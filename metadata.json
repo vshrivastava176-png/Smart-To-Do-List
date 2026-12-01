@@ -1,0 +1,6 @@
+{
+  "name": "Smart To-Do List",
+  "description": "A clean, modern student task planner and to-do dashboard with localStorage persistence, task filtering, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
